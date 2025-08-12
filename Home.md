@@ -30,12 +30,13 @@ $ pepystats versions chunkwrap --versions 2.4.1 2.4.0 --months 2 --fmt md
 Tip: add `--plot` to detailed or versions to show a quick chart (needs a display).
 
 ## Common flags
-project PyPI name (e.g. chunkwrap)
---months INT lookback window; 0 disables trimming (default 3)
---granularity daily | weekly | monthly | yearly (for detailed/versions)
---fmt plain | md | csv (default plain)
---api-key KEY pepy API key (or set PEPY_API_KEY)
---no-ci kept for parity; ignored with public v2 data
+
+- `project` — PyPI package name (e.g., `chunkwrap`)
+- `--months INT` — lookback window (default: 3); `0` disables trimming
+- `--granularity {daily|weekly|monthly|yearly}` — for `detailed` and `versions`
+- `--fmt {plain|md|csv}` — output format (default: `plain`)
+- `--api-key KEY` — pepy API key (or use `$PEPY_API_KEY`)
+- `--no-ci` — kept for parity; ignored by public v2
 
 ## Quickstart (Python)
 
